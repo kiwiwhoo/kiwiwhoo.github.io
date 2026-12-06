@@ -1,73 +1,62 @@
+Raphael Moise – Personal Portfolio
+Project Overview
 
-# Raphael Moise – Personal Portfolio
+This is my personal portfolio website developed for COP 3835 – Designing Web Pages at Florida International University, Fall 2026.
 
-## Project Overview
+The website introduces me as an Information Technology student and showcases my skills, interests, and sample academic projects.
 
-This project is a responsive personal portfolio website developed
-for COP 3835 – Designing Web Pages at Florida International University.
+Technologies Used
+HTML5
+CSS3
+JavaScript
+Flexbox
+CSS Grid
+Git and GitHub
+GitHub Pages
+Website Features
+Responsive mobile-first design
+Desktop and mobile navigation
+About Me section
+Technical skills table
+JavaScript-generated project gallery
+Dark and light theme toggle
+Contact form with validation
+Keyboard accessibility
+Responsive layouts
+Sample Projects
+Personal Portfolio Website
+IT Help Desk Support System
+Responsive Business Website
 
-The portfolio introduces Raphael Moise, an Information Technology
-student, and showcases academic interests, technical skills, and
-sample projects.
+These are sample academic projects created for portfolio demonstration.
 
-## Technologies
+Performance and SEO
 
-- HTML5
-- CSS3
-- JavaScript
-- Flexbox
-- CSS Grid
-- Git and GitHub
-- GitHub Pages
+Google Chrome Lighthouse results:
 
-## Website Features
+Category	Score
+Performance	90
+Accessibility	96
+Best Practices	96
+SEO	100
+Project Structure
+index.html – Main webpage
+style.css – Website styling
+script.js – Interactive functionality
+images/ – JPG image assets, if included
+wireframes/ – Low and high fidelity JPG wireframes
+documentation/ – Performance and usability reports
+Deployment
 
-- Responsive mobile-first design
-- Accessible dropdown navigation
-- About Me section
-- Technical skills table
-- JavaScript-generated project gallery
-- Dark and light theme toggle
-- Validated contact form
-- JSON.stringify() and JSON.parse()
-- Keyboard navigation and visible focus states
+The website is published using GitHub Pages from the main branch and root directory.
 
-## Sample Projects
+Author
 
-1. Personal Portfolio Website
-2. IT Help Desk Support System
-3. Responsive Business Website
-
-These are sample academic portfolio projects.
-
-## Installation
-
-1. Download or clone the repository.
-2. Open index.html in a web browser.
-3. Explore the portfolio sections and interactive features.
-
-## Deployment
-
-This website is intended to be hosted through GitHub Pages
-using the main branch and the root directory.
-
-## Testing
-
-Test the website at approximately:
-- 375px mobile
-- 768px tablet
-- 1280px desktop
-
-Perform Lighthouse testing and browser compatibility testing
-before completing the final submission.
-
-## Author
-
-Raphael Moise  
-Information Technology Student  
+Raphael Moise
+Information Technology Student
 Florida International University
 
-## GitHub Links
+GitHub Links
 
 GitHub Repository URL:
 https://github.com/kiwiwhoo/kiwiwhoo.github.io
